@@ -1,2 +1,6 @@
+Python 3.x (with pip and ideally a virtual environment via python3 -m venv venv)
+Cowrie Honeypot installed and running on a Linux environment (your README specifically references /home/cowrie/cowrie/var/log/cowrie/cowrie.json, so Linux/Ubuntu or a VM is needed for the live attack stream and start/stop controls)
+Google AI Studio API Key (free tier from aistudio.google.com) for the AI Analyze and Report tabs
+Python Dependencies (from your requirements.txt)
 flask>=3.0
 google-generativeai==0.8.3

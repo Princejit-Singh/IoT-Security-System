@@ -12,10 +12,10 @@ Flask + HTML/CSS Control Center for your IoT Honeypot project.
 
 ### 1. Install dependencies
 ```bash
-pip install flask 
+pip install -r requirements.txt
 ```
 
-### 2. Run the app
+### 2. Run the app (for localhost)
 ```bash
 python app.py
 ```

@@ -32,7 +32,7 @@ https://iot-security-system-1-fpjy.onrender.com
 3. **AI Analyze tab** — Upload cowrie.json → enter API key → click Analyze
 4. **Report tab** — View and download the full AI report
 
-## Getting Anthropic API Key
+## Getting API Key
 1. Go to https://aistudio.google.com
 2. Sign up / Login
 3. Create an API key
